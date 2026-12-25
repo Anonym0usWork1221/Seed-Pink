@@ -8,7 +8,6 @@
 [![Python](https://img.shields.io/badge/language-Python%203-blue.svg)](https://www.python.org)
 
  *  Date   : 2024/09/28
- *  Author : **__Abdul Moez__**
 
  **MIT License**
 
